@@ -26,4 +26,4 @@ The Weather App is a global meteorological tracking application built with Flutt
 ### Installation
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Elhosseny30/Weather-App.git](https://github.com/Elhosseny30/Weather-App.git)
+   git clone https://github.com/Elhosseny30/WeatherApp.git
